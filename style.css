@@ -1,0 +1,76 @@
+
+
+/* Configuração geral da página */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f3f8;
+    color: #19243d;
+    margin: 0;
+}
+
+
+/* Estilo do cabeçalho */
+header {
+    background-color: #19243d;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+
+/* Cor do título principal */
+header h1 {
+    color: #f7df1e;
+}
+
+
+/* Organização do conteúdo principal */
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 15px;
+}
+
+
+/* Estilo das três secções */
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px #cccccc;
+}
+
+
+/* Estilo dos títulos das secções */
+h2 {
+    color: #19243d;
+}
+
+
+/* Estilo dos botões */
+button {
+    background-color: #19243d;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+
+/* Alteração da cor quando o rato passa sobre o botão */
+button:hover {
+    background-color: #f7df1e;
+    color: #19243d;
+}
+
+
+/* Estilo do rodapé */
+footer {
+    background-color: #19243d;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
